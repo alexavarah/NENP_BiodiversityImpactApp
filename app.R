@@ -7,6 +7,7 @@ library(metafor)
 library(shinycssloaders)
 library(shinyWidgets)
 library(leaflet)
+library(pacman) # for p_load(), used in prepare_data.R
 
 # *************************************************
 # Load and prepare data ----
@@ -1495,6 +1496,6 @@ server <- function(input, output, session) {
 
 
 # Run ----
-#shinyApp(ui, server)
-shiny::runApp()
+shinyApp(ui, server)
+#shiny::runApp()
 #rsconnect::deployApp() #NB only run this code in the console! Never have it in the app.
